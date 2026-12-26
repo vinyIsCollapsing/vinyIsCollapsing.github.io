@@ -211,5 +211,45 @@ document.addEventListener("DOMContentLoaded", function () {
 
         atualizarDatas();
         document.addEventListener("idiomaAlterado", atualizarDatas);
+
+        /* ============================================
+        7. FILTRO DE HABILIDADES RELACIONADAS AOS PROJETOS
+        ============================================ */
+
+        const botoesFiltro = document.querySelectorAll(".filtro-hab");
+        const cardsFiltraveis = document.querySelectorAll("[data-skills]");
+        const contador = document.getElementById("contador");
+        const btnLimpar = document.getElementById("limpar-filtros");
+        const avisoVazio = document.getElementById("vazio");
+        const selecionadas = new Set();
+
+        function aplicarFiltros() {
+            let visiveis = 0;
+            cardsFiltraveis.forEach(function (card) {
+                const habilidades = card.dataset.skills.split(" ");
+                const mostra = [...selecionadas].every(function (h) { return habilidades.includes(h); });
+                card.hidden = !mostra;
+                if (mostra) visiveis++;
+            });
+            const ativo = selecionadas.size > 0;
+            btnLimpar.hidden = !ativo;
+            contador.textContent = ativo ? traduzir("filtro.contador").replace("{n}", visiveis).replace("{total}", cardsFiltraveis.length) : "";
+            avisoVazio.hidden = !ativo || visiveis > 0;
+        }
+
+        botoesFiltro.forEach(function (btn) {
+            btn.addEventListener("click", function () {
+                const h = btn.dataset.skill;
+                if (selecionadas.has(h)) selecionadas.delete(h); else selecionadas.add(h);
+                btn.setAttribute("aria-pressed", String(selecionadas.has(h)));
+                aplicarFiltros();
+            });
+        });
+
+        btnLimpar.addEventListener("click", function () {
+            selecionadas.clear();
+            botoesFiltro.forEach(function (b) { b.setAttribute("aria-pressed", "false"); });
+            aplicarFiltros();
+        });
    
    });

@@ -60,15 +60,26 @@
             <p>
                 <span id="texto-digitado"></span><span class="cursor" aria-hidden="true">|</span>
             </p>
-            <h3 data-i18n="sobre.habilidades"></h3>
-            <ul>
-                <li>C/C++</li>
-                <li>Python</li>
-                <li>Matlab/Julia</li>
-                <li>VHDL/Verilog</li>
-                <li>Arduino/Raspberry</li>
-                <li>STM32/ESP32</li>
-            </ul>
+
+            <!--- Habilidades -->
+            <h3 id="titulo-habilidades" data-i18n="sobre.habilidades"></h3>
+            
+            <!--- Filtros -->
+            <div class="filtros" role="group" aria-label="titulo-habilidades">
+                <ul>
+                    <li><button class="filtro-hab" data-skill="cpp" aria-pressed="false">           C/C++</button></li>
+                    <li><button class="filtro-hab" data-skill="python" aria-pressed="false">        Python</button></li>
+                    <li><button class="filtro-hab" data-skill="octave" aria-pressed="false">        Octave</button></li>
+                    <li><button class="filtro-hab" data-skill="coppeliasim" aria-pressed="false">   CoppeliaSim</button></li>
+                    <li><button class="filtro-hab" data-skill="microbit" aria-pressed="false">      BBC Microbit</button></li>
+                    <li><button class="filtro-hab" data-skill="platformio" aria-pressed="false">    PlatformIO</button></li>
+                    <li><button class="filtro-hab" data-skill="freecad" aria-pressed="false">       FreeCAD</button></li>
+                    <li><button class="filtro-hab" data-skill="cmake" aria-pressed="false">         CMake</button></li>
+                    <li><button id="limpar-filtros" type="button" hidden data-i18n="sobre.limpar-filtros"></button></li>
+                    <p id="contador" aria-live="polite"></p>
+                </ul>
+            </div>
+            <p id="vazio" hidden>Nenhum projeto com essa combinação.</p>
         </section>
 
         <!-- Projetos -->
@@ -76,7 +87,7 @@
             <h2 data-i18n="projetos.titulo"></h2>
             <div class="grade-projetos">
                 <!-- Modelisation 3D -->
-                <article class="projeto" data-repo="Modelisation3D" data-skills="Octave CoppeliaSim ZeroMQ">
+                <article class="projeto" data-repo="Modelisation3D" data-skills="octave coppeliasim zeromq">
                     <div class="projeto-imagem">
                         <img src="assets/circle_trajectory.gif" alt="KUKA LBR4+ desenhando um círculo" data-i18n-alt="m3d.alt">
                     </div>
@@ -97,7 +108,7 @@
                 </article>
 
                 <!-- Emerging Constellation -->
-                <article class="projeto" data-repo="EmergingConstellation">
+                <article class="projeto" data-repo="EmergingConstellation" data-skills="cpp platformio microbit">
                     <div class="projeto-imagem">
                         <img src="assets/syncWave.gif" alt="Microbit V2 sendo sincronizadas" data-i18n-alt="ep.alt">
                     </div>
@@ -108,7 +119,7 @@
                         <ul class="projeto-tags">
                             <li>C/C++</li>
                             <li>PlatformIO</li>
-                            <li>BBC Microbit V2</li>
+                            <li>BBC Microbit</li>
                         </ul>
                         <a href="https://github.com/vinyIsCollapsing/EmergingConstellation" target="_blank" rel="noopener noreferrer" data-i18n="projetos.ver"></a>
                     </div>
@@ -116,7 +127,7 @@
                 </article>
 
                 <!-- Isometric Game -->
-                <article class="projeto" data-repo="GameIsometric">
+                <article class="projeto" data-repo="GameIsometric" data-skills="cpp raylib cmake catch2">
                     <div class="projeto-imagem">
                         <img src="assets/Placeholder.jpg" alt="Vecteezy.com">
                     </div>
@@ -125,7 +136,7 @@
                         <span class="status status-evolucao" data-i18n="status.evolucao"></span>
                         <p data-i18n-html="iso.desc"></p>
                         <ul class="projeto-tags">
-                            <li>C++17</li>
+                            <li>C/C++</li>
                             <li>Raylib</li>
                             <li>GLM</li>
                             <li>CMake</li>
@@ -137,7 +148,7 @@
                 </article>
 
                 <!-- Heimlich -->
-                <article class="projeto">
+                <article class="projeto" data-skills="freecad arduino">
                     <div class="projeto-imagem">
                         <img src="assets/heimlich.png" alt="Protótipo do dispositivo de auxílio à manobra de Heimlich" data-i18n-alt="heimlich.alt">
                     </div>
@@ -176,6 +187,7 @@
         <section id="contato">
             <h2 data-i18n="contato.titulo"></h2>
             <h3> Vinícius Rocha Miranda Souza</h3>
+            <p><span data-i18n="contato.curriculo"></span> <a href="assets/curriculo/Curriculum_Vitae-PT.pdf" data-cv target="_blank" rel="noopener noreferrer" data-i18n="nav.cv"></a>
             <p><span data-i18n="contato.texto"></span> <a href="https://github.com/vinyIsCollapsing" target="_blank" rel="noopener noreferrer">GitHub</a></p>
             <p><span data-i18n="contato.texto"></span> <a href="https://www.linkedin.com/in/v1nnye/" target="_blank" rel="noopener noreferrer">LinkedIn</a></p>
         </section>
@@ -183,7 +195,6 @@
 
     <!-- Rodape -->
     <footer>
-        <a href="assets/curriculo/Curriculum_Vitae-PT.pdf" data-cv target="_blank" rel="noopener noreferrer" data-i18n="nav.cv"></a>
         <p class="humor" data-i18n="rodape.humor"></p>
         <p>&copy; 2026 vinyIsCollapsing</p>
     </footer>

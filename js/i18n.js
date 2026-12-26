@@ -27,8 +27,10 @@
            "nav.contato": "Contato",
            "nav.cv": "Curriculum Vitae",
            "sobre.titulo": "Sobre mim",
-           "sobre.habilidades": "Habilidades",
            "sobre.texto": "Engenheiro de Computação formado pela PUCRS, com dupla diplomação realizada na Polytech Montpellier em Microeletrônica e Automática através do programa BRAFITEC (Brasil France Ingénieur Technologie). Com foco em robótica, sistemas embarcados e modelagem 3D, do firmware à simulação.",
+           "sobre.habilidades": "Habilidades",
+           "sobre.limpar-filtros": "Limpar filtro",
+           "filtro.contador": "{n} de {total} projetos",
            "projetos.titulo": "Meus Projetos",
            "atualizado": "Última modificação no projeto em",
            "projetos.ver": "Ver no GitHub",
@@ -49,6 +51,7 @@
            "exp.titulo": "Experiência",
            "rodape.humor": "Nas horas vagas, faço análise informal precisa de eventos notáveis ou relacionamentos interpessoais, popularmente conhecida como fofoca. No expediente, faço engenharia.",
            "contato.titulo": "Contato",
+           "contato.curriculo": "Confira meu currículo",
            "contato.texto": "Me encontre no"
        },
        en: {
@@ -66,8 +69,10 @@
            "nav.contato": "Contact",
            "nav.cv": "Curriculum Vitae",
            "sobre.titulo": "About me",
-           "sobre.habilidades": "Skills",
            "sobre.texto": "Computer Engineer with a degree from PUCRS, holding a dual degree in Microelectronics and Automation from Polytech Montpellier through the BRAFITEC (Brasil France Ingénieur Technologie) program. Specializes in robotics, embedded systems, and 3D modeling, from firmware to simulation.",
+           "sobre.habilidades": "Skills",
+           "sobre.limpar-filtros": "Clean filter",
+           "filtro.contador": "{n} of {total} projects",
            "projetos.titulo": "My Projects",
            "atualizado": "Last modification to the project on",
            "projetos.ver": "View on GitHub",
@@ -88,6 +93,7 @@
            "exp.titulo": "Experience",
            "rodape.humor": "In my spare time, I conduct informal yet precise analysis of notable events and interpersonal relationships, popularly known as gossip. During working hours, I do engineering.",
            "contato.titulo": "Contact",
+           "contato.curriculo": "Check out my resume",
            "contato.texto": "Find me on"
        },
        fr: {
@@ -105,8 +111,10 @@
            "nav.contato": "Contact",
            "nav.cv": "Curriculum Vitae",
            "sobre.titulo": "À propos de moi",
-           "sobre.habilidades": "Compétences",
            "sobre.texto": "Ingénieur en informatique diplômé de la PUCRS, titulaire d'un double diplôme obtenu à Polytech Montpellier en microélectronique et automatique dans le cadre du programme BRAFITEC (Brésil-France Ingénieur Technologie). Spécialisé en robotique, systèmes embarqués et modélisation 3D, du micrologiciel à la simulation.",
+           "sobre.habilidades": "Compétences",
+           "sobre.limpar-filtros": "Nettoyer le filtre",
+           "filtro.contador": "{n} projets sur {total}",
            "projetos.titulo": "Mes projets",
            "atualizado": "Dernière modification apportée au projet le",
            "projetos.ver": "Voir sur GitHub",
@@ -127,6 +135,7 @@
            "exp.titulo": "Expérience",
            "rodape.humor": "Pendant mon temps libre, je mène une analyse informelle mais précise d'événements notables et de relations interpersonnelles, communément appelée commérage. Pendant mes heures de travail, je fais de l'ingénierie.",
            "contato.titulo": "Contact",
+           "cantato.curriculo": "Consultez mon CV",
            "contato.texto": "Retrouvez-moi sur"
        }
    };

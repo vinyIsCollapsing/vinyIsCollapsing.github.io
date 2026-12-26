@@ -29,13 +29,6 @@ h1, h2, h3 {
     letter-spacing: -0.5px;
 }
 
-.pai {
-    display: flex;           
-    justify-content: center; 
-    gap: 2rem;               
-    align-items: center;     
-}
-
 header {
     background-color: var(--cor-header);
     color: white;
@@ -163,22 +156,46 @@ footer .humor {
     color: var(--cor-texto-claro);
 }
 
-#sobre ul {
-    list-style: none;
+#sobre .filtros ul {
     display: flex;
     flex-wrap: wrap;
     gap: 0.5rem;
     margin-top: 0.75rem;
+    list-style: none;
 }
 
-#sobre li {
-    background-color: var(--cor-card);
+#sobre .filtros li {
+    list-style: none;
+}
+
+.filtro-hab {
+    background: var(--cor-card);
+    color: var(--cor-texto);
     border: 1px solid var(--cor-borda);
     padding: 0.35rem 0.85rem;
     border-radius: 20px;
+    font: inherit;
     font-size: 0.9rem;
-    color: var(--cor-texto);
+    cursor: pointer;
+    transition: background-color 0.2s, color 0.2s;
 }
+
+.filtro-hab:hover {
+    border-color: var(--cor-primaria);
+}
+
+.filtro-hab[aria-pressed="true"] {
+    background: var(--cor-primaria);
+    color: #fff;
+    border-color: var(--cor-primaria);
+}
+
+.filtro-hab:focus-visible {
+    outline: 2px solid var(--cor-primaria);
+    outline-offset: 2px;
+}
+
+[hidden] { display: none !important; }
 
 /* ===== Responsividade ===== */
 @media (max-width: 768px) {
