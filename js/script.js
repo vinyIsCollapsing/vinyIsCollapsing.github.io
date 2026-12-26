@@ -171,5 +171,45 @@ document.addEventListener("DOMContentLoaded", function () {
                elementoTexto.textContent = traduzir("sobre.texto");
            }
        });
+
+        /* ============================================
+        6. MARCAÇÃO TEMPORAL DE CADA PROJETO ATRAVÉS DO GITHUB
+        ============================================ */
+
+       const DURACAO_CACHE = 6 * 60 * 60 * 1000;
+
+        async function buscarRepositorio(nome) {
+            const chave = "gh:" + nome;
+            try {
+                const salvo = JSON.parse(localStorage.getItem(chave) || "null");
+                if (salvo && Date.now() - salvo.quando < DURACAO_CACHE) return salvo.dados;
+            } catch (e) {}
+
+            const resposta = await fetch("https://api.github.com/repos/vinyIsCollapsing/" + nome, {
+                headers: { Accept: "application/vnd.github+json" }
+            });
+            if (!resposta.ok) return null;
+
+            const json = await resposta.json();
+            const dados = { pushed_at: json.pushed_at, topics: json.topics || [] };
+            try {
+                localStorage.setItem(chave, JSON.stringify({ quando: Date.now(), dados: dados }));
+            } catch (e) {}
+            return dados;
+        }
+
+        async function atualizarDatas() {
+            const locale = document.documentElement.lang;
+            for (const card of document.querySelectorAll("[data-repo]")) {
+                const dados = await buscarRepositorio(card.dataset.repo);
+                const alvo = card.querySelector(".atualizado");
+                if (!dados || !alvo) continue;
+                const data = new Date(dados.pushed_at).toLocaleDateString(locale, {day: "numeric", month: "long", year: "numeric" });
+                alvo.textContent = traduzir("atualizado") + " " + data;
+            }
+        }
+
+        atualizarDatas();
+        document.addEventListener("idiomaAlterado", atualizarDatas);
    
    });

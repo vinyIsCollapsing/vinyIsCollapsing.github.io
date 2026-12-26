@@ -3,7 +3,7 @@
     <head>
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <meta name="description" content="Portfólio de VinyIsCollapsing, estudante de engenharia com projetos em robótica, modelagem 3D e programação.">
+        <meta name="description" content="Portfólio de VinyIsCollapsing, engenheiro de computação com projetos em robótica, modelagem 3D e sistemas embarcados.">
         <meta name="author" content="VinyIsCollapsing">
         <meta name="theme-color" content="#24292e">
 
@@ -20,13 +20,13 @@
         <link rel="preconnect" href="https://fonts.googleapis.com">
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
         <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
-        <title>Portfólio | VinyIsCollapsing — Robótica, 3D e Programação</title>
+        <title>Portfólio | VinyIsCollapsing </title>
         <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'></svg>">
         <link rel="stylesheet" href="css/style.css">
     </head>
 
 <body>
-    <a href="#conteudo" class="skip-link" data-i18n="pular">Pular para o conteúdo</a>
+    <a href="#conteudo" class="skip-link" data-i18n="pular"></a>
 
     <!-- Cabecalho -->
     <header>
@@ -38,27 +38,29 @@
         </div>
 
         <h1>VinyIsCollapsing</h1>
-        <p data-i18n="subtitulo">Desenvolvedor | Robótica, Modelagem 3D e Programação</p>
+        <p data-i18n="subtitulo"></p>
         <button class="menu-toggle" data-i18n-aria="menu_abrir" aria-label="Abrir menu" aria-expanded="false">
             ☰
         </button>
         <button class="tema-toggle" data-i18n-aria="tema_alternar" aria-label="Alternar tema">🌙</button>
         <nav>
             <ul>
-                <li><a href="#sobre" data-i18n="nav.sobre">Sobre</a></li>
-                <li><a href="#projetos" data-i18n="nav.projetos">Projetos</a></li>
-                <li><a href="#contato" data-i18n="nav.contato">Contato</a></li>
+                <li><a href="#sobre" data-i18n="nav.sobre"></a></li>
+                <li><a href="#projetos" data-i18n="nav.projetos"></a></li>
+                <li><a href="#experiencia" data-i18n="nav.experiencia"></a></li>
+                <li><a href="#contato" data-i18n="nav.contato"></a></li>
+                <li><a href="assets/curriculo/Curriculum_Vitae-PT.pdf" data-cv target="_blank" rel="noopener noreferrer" data-i18n="nav.cv"></a></li>
             </ul>
         </nav>
     </header>
 
     <main id="conteudo">
         <section id="sobre">
-            <h2 data-i18n="sobre.titulo">Sobre mim</h2>
+            <h2 data-i18n="sobre.titulo"></h2>
             <p>
                 <span id="texto-digitado"></span><span class="cursor" aria-hidden="true">|</span>
             </p>
-            <h3 data-i18n="sobre.habilidades">Habilidades</h3>
+            <h3 data-i18n="sobre.habilidades"></h3>
             <ul>
                 <li>C/C++</li>
                 <li>Python</li>
@@ -71,65 +73,57 @@
 
         <!-- Projetos -->
         <section id="projetos">
-            <h2 data-i18n="projetos.titulo">Meus Projetos</h2>
+            <h2 data-i18n="projetos.titulo"></h2>
             <div class="grade-projetos">
-                <article class="projeto">
+                <!-- Modelisation 3D -->
+                <article class="projeto" data-repo="Modelisation3D" data-skills="Octave CoppeliaSim ZeroMQ">
                     <div class="projeto-imagem">
                         <img src="assets/circle_trajectory.gif" alt="KUKA LBR4+ desenhando um círculo" data-i18n-alt="m3d.alt">
                     </div>
                     <div class="projeto-conteudo">
                         <h3>Modelisation3D</h3>
-                        <p data-i18n="m3d.desc">
-                            Modelagem cinemática e controle de um KUKA LBR4+ (7 eixos) em Octave.
-                            Inclui cinemática direta/inversa, Jacobiano e integração em tempo real com o CoppeliaSim.
-                        </p>
+                        <span class="status status-concluido" data-i18n="status.concluido"></span>
+                        <p data-i18n="m3d.desc"></p>
                         <ul class="projeto-tags">
                             <li>Octave</li>
                             <li>CoppeliaSim</li>
                             <li>Kuka LBR4+ (7-DOF)</li>
-                            <li>Error &lt; 1 mm</li>
+                            <li data-i18n="m3d.tag_erro"></li>
                             <li>ZeroMQ API</li>
                         </ul>
-                        <a href="https://github.com/vinyIsCollapsing/Modelisation3D" target="_blank" rel="noopener noreferrer" data-i18n="projetos.ver">Ver no GitHub</a>
+                        <a href="https://github.com/vinyIsCollapsing/Modelisation3D" target="_blank" rel="noopener noreferrer" data-i18n="projetos.ver"></a>
                     </div>
+                    <p class="atualizado"></p>
                 </article>
 
-                <article class="projeto">
+                <!-- Emerging Constellation -->
+                <article class="projeto" data-repo="EmergingConstellation">
                     <div class="projeto-imagem">
                         <img src="assets/syncWave.gif" alt="Microbit V2 sendo sincronizadas" data-i18n-alt="ep.alt">
                     </div>
                     <div class="projeto-conteudo">
                         <h3>EmergingConstellation</h3>
-                        <p data-i18n="ep.desc">
-                            Um pequeno enxame de placas BBC micro:bit v2 sem líder.
-                            Cada uma segue uma regra local simples, e, com o tempo, o grupo inteiro acaba trabalhando em conjunto.
-                        </p>
+                        <span class="status status-evolucao" data-i18n="status.evolucao"></span>
+                        <p data-i18n="ep.desc"></p>
                         <ul class="projeto-tags">
                             <li>C/C++</li>
                             <li>PlatformIO</li>
                             <li>BBC Microbit V2</li>
                         </ul>
-                        <a href="https://github.com/vinyIsCollapsing/EmergingConstellation" target="_blank" rel="noopener noreferrer" data-i18n="projetos.ver">Ver no GitHub</a>
+                        <a href="https://github.com/vinyIsCollapsing/EmergingConstellation" target="_blank" rel="noopener noreferrer" data-i18n="projetos.ver"></a>
                     </div>
+                    <p class="atualizado"></p>
                 </article>
 
-                <article class="projeto">
+                <!-- Isometric Game -->
+                <article class="projeto" data-repo="GameIsometric">
                     <div class="projeto-imagem">
                         <img src="assets/Placeholder.jpg" alt="Vecteezy.com">
                     </div>
                     <div class="projeto-conteudo">
                         <h3>IsometricGame</h3>
-                        <p data-i18n-html="iso.desc">
-                            Protótipo de jogo isométrico 2D <br>
-                            <b>Classe:</b> Protótipo <br>
-                            <b>Nível:</b> 5 (13 testes, build reproduzível) <br>
-                            <b>Alinhamento:</b> Neutro e Modular <br>
-                            <b>Habilidades:</b> Geração Procedural, FSM de 8 Direções, Upcast de Resolução<br>
-                            <b>Fraqueza:</b> Inimigos (ainda não implementados)<br>
-                            <small style="color: #888; font-style: italic;">
-                              — Assinado: O Programador, responsável técnico pelo caos
-                            </small>
-                        </p>
+                        <span class="status status-evolucao" data-i18n="status.evolucao"></span>
+                        <p data-i18n-html="iso.desc"></p>
                         <ul class="projeto-tags">
                             <li>C++17</li>
                             <li>Raylib</li>
@@ -137,20 +131,21 @@
                             <li>CMake</li>
                             <li>Catch2 v3</li>
                         </ul>
-                        <a href="https://github.com/vinyIsCollapsing/GameIsometric" target="_blank" rel="noopener noreferrer" data-i18n="projetos.ver">Ver no GitHub</a>
+                        <a href="https://github.com/vinyIsCollapsing/GameIsometric" target="_blank" rel="noopener noreferrer" data-i18n="projetos.ver"></a>
                     </div>
+                    <p class="atualizado"></p>
                 </article>
 
+                <!-- Heimlich -->
                 <article class="projeto">
                     <div class="projeto-imagem">
                         <img src="assets/heimlich.png" alt="Protótipo do dispositivo de auxílio à manobra de Heimlich" data-i18n-alt="heimlich.alt">
                     </div>
                     <div class="projeto-conteudo">
-                        <h3 data-i18n="heimlich.titulo">Protótipo Heimlich</h3>
-                        <p data-i18n="heimlich.desc">
-                            Protótipo eletrônico de baixo custo que orienta a aplicação da manobra de Heimlich, com sensor de força, Arduino e áudios de orientação. Projeto de design estudantil da PUCRS, desenvolvido por uma equipe de cinco integrantes. Responsável pela modelagem e impressão 3D do protótipo.
-                        </p>
-                        <strong data-i18n="heimlich.premio">Projeto vencedor mundial no IEEE CAS Student Design Competition (ISCAS 2023).</strong>
+                        <h3 data-i18n="heimlich.titulo"></h3>
+                        <span class="status status-concluido" data-i18n="status.concluido"></span>
+                        <p data-i18n="heimlich.desc"></p>
+                        <strong data-i18n="heimlich.premio"></strong>
                         <ul class="projeto-tags">
                             <li>Arduino Nano</li>
                             <li>PCB</li>
@@ -158,22 +153,37 @@
                             <li>FreeCAD</li>
                             <li>3D Printing</li>
                         </ul>
-                        <a href="https://www.pucrs.br/politecnica/wp-content/uploads/sites/166/2023/03/SDC-PUCRS-report.pdf" target="_blank" rel="noopener noreferrer" data-i18n="projetos.relatorio">Ver relatório (PDF)</a>
+                        <a href="https://ieee-cas.org/event/conference/cass-student-design-competition-2022-2023" target="_blank" rel="noopener noreferrer" data-i18n="heimlich.ieee"></a>
+                        <a href="https://www.pucrs.br/politecnica/wp-content/uploads/sites/166/2023/03/SDC-PUCRS-report.pdf" target="_blank" rel="noopener noreferrer" data-i18n="projetos.relatorio"></a>
                     </div>
                 </article>
             </div>
         </section>
 
+        <!-- Experiência -->
+        <section id="experiencia">
+            <h2 data-i18n="exp.titulo"></h2>
+            <ol class="linha-tempo">
+                <li><time>2026</time> <strong>Estágio em P&amp;D de sistemas embarcados</strong>, ADVEEZ, fev–ago. Sensor de carga por indução.</li>
+                <li><time>2025</time> <strong>Estágio de pesquisa</strong>, LIRMM, Montpellier, abr–jul. Ferramenta de análise de impacto ambiental de software.</li>
+                <li><time>2023</time> <strong>Vencedor mundial</strong>, IEEE CAS Student Design Competition, projeto Heimlich.</li>
+                <li><time>2024-2026</time> <strong>Dupla diplomação BRAFITEC</strong>, Polytech Montpellier, Microeletrônica e Automática.</li>
+                <li><time>2021-2026</time> <strong>Engenharia de Computação</strong>, PUCRS.</li>
+            </ol>
+        </section>
+
         <!-- Contato -->
         <section id="contato">
-            <h2 data-i18n="contato.titulo">Contato</h2>
+            <h2 data-i18n="contato.titulo"></h2>
             <h3> Vinícius Rocha Miranda Souza</h3>
-            <p><span data-i18n="contato.texto">Me encontre no</span> <a href="https://github.com/vinyIsCollapsing" target="_blank" rel="noopener noreferrer">GitHub</a></p>
+            <p><span data-i18n="contato.texto"></span> <a href="https://github.com/vinyIsCollapsing" target="_blank" rel="noopener noreferrer">GitHub</a></p>
         </section>
     </main>
 
     <!-- Rodape -->
     <footer>
+        <a href="assets/curriculo/Curriculum_Vitae-PT.pdf" data-cv target="_blank" rel="noopener noreferrer" data-i18n="nav.cv"></a>
+        <p class="humor" data-i18n="rodape.humor"></p>
         <p>&copy; 2026 vinyIsCollapsing</p>
     </footer>
 
