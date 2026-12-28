@@ -84,6 +84,9 @@ document.addEventListener("DOMContentLoaded", function () {
     document.querySelectorAll(".projeto").forEach(function (card) {
         observerCards.observe(card);
     });
+    document.querySelectorAll(".linha-tempo li").forEach(function (item) {
+        observerCards.observe(item);
+    });
 
 
         /* ============================================

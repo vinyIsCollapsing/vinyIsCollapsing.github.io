@@ -10,6 +10,13 @@
     en: "assets/curriculo/Curriculum_Vitae-EN.pdf",
     fr: "assets/curriculo/Curriculum_Vitae-FR.pdf"
    };
+   const LINKS = {
+    pucrsCurso: "https://portal.pucrs.br/ensino/cursos/graduacao/engenharia-de-computacao/",
+    pucrs: "https://portal.pucrs.br/",
+    polytech: "https://www.polytech.umontpellier.fr/",
+    mea: "https://www.polytech-montpellier.fr/formation/cycle-ingenieur/electronique-informatique-industrielle/mea-microelectronique-et-automatique",
+    ieee: "https://ieee-cas.org/event/conference/cass-student-design-competition-2022-2023"
+};
 
    const TRADUCOES = {
        pt: {
@@ -67,11 +74,11 @@
             "iso.desc": 'Protótipo de jogo isométrico 2D <br><b>Classe:</b> Protótipo <br><b>Nível:</b> 5 (13 testes, build reproduzível) <br><b>Alinhamento:</b> Neutro e Modular <br><b>Habilidades:</b> Geração Procedural, FSM de 8 Direções, Upcast de Resolução<br><b>Fraqueza:</b> Inimigos (ainda não implementados)<br><small style="color: #888; font-style: italic;">— Assinado: O Programador, responsável técnico pelo caos</small>',
             
             "exp.titulo": "Experiência e formação",
-            "exp.1": "<time>2026</time> <strong>Estágio em P&amp;D de sistemas embarcados</strong>, ADVEEZ, fev–ago. Sensor de carga por indução.",
-            "exp.2": "<time>2025</time> <strong>Estágio de pesquisa</strong>, LIRMM, Montpellier, abr–jul. Ferramenta de análise de impacto ambiental de software.",
-            "exp.3": "<time>2024–2026</time> <strong>Dupla diplomação BRAFITEC</strong>, Polytech Montpellier, Microeletrônica e Automática.",
-            "exp.4": "<time>2023</time> <strong>Vencedor mundial</strong>, IEEE CAS Student Design Competition, projeto Heimlich.",
-            "exp.5": "<time>2021–2026</time> <strong>Engenharia de Computação</strong>, PUCRS.",
+            "exp.1": `<time>2021–2026 <span class='tipo'>Formação</span> </time> <strong>${linkExterno(LINKS.pucrsCurso, "Engenharia de Computação")}</strong>, ${linkExterno(LINKS.pucrs, "PUCRS")}.`,
+            "exp.2": `<time>2023 <span class='tipo'>Prêmio</span></time> <strong>${linkExterno(LINKS.ieee, "Vencedor mundial")}</strong>, IEEE CAS Student Design Competition, projeto Heimlich.`,
+            "exp.3": `<time>2024–2026  <span class='tipo'>Formação</span></time> <strong>Dupla diplomação BRAFITEC</strong>, ${linkExterno(LINKS.polytech, "Polytech Montpellier")}, ${linkExterno(LINKS.mea, "Microeletrônica e Automática")}.`,
+            "exp.4": `<time>2025 <span class='tipo'>Estágio</span></time> <strong>Estágio de pesquisa</strong>, LIRMM, Montpellier, abr–jul. Ferramenta de análise de impacto ambiental de software.`,
+            "exp.5": `<time>2026 <span class='tipo'>Estágio</span></time> <strong>Estágio em P&amp;D de sistemas embarcados</strong>, ADVEEZ, fev–ago. Sensor de carga por indução.`,
             
             "rodape.humor": "Nas horas vagas, faço análise informal precisa de eventos notáveis ou relacionamentos interpessoais, popularmente conhecida como fofoca. No expediente, faço engenharia.",
             
@@ -135,11 +142,11 @@
             
             
             "exp.titulo": "Experience and education",
-            "exp.1": "<time>2026</time> <strong>Embedded systems R&amp;D internship</strong>, ADVEEZ, Feb–Aug. Inductive load sensor.",
-            "exp.2": "<time>2025</time> <strong>Research internship</strong>, LIRMM, Montpellier, Apr–Jul. Tool for the environmental impact analysis of software.",
-            "exp.3": "<time>2024–2026</time> <strong>BRAFITEC double degree</strong>, Polytech Montpellier, Microelectronics and Automatic Control.",
-            "exp.4": "<time>2023</time> <strong>World winner</strong>, IEEE CAS Student Design Competition, Heimlich project.",
-            "exp.5": "<time>2021–2026</time> <strong>Computer Engineering</strong>, PUCRS.",
+            "exp.1": `<time>2021–2026</time> <strong>${linkExterno(LINKS.pucrsCurso, "Computer Engineering")}</strong> <span class='tipo'>Education</span>, ${linkExterno(LINKS.pucrs, "PUCRS")}.`,
+            "exp.2": `<time>2023</time> <strong>${linkExterno(LINKS.ieee, "World winner")}</strong> <span class='tipo'>Award</span>, IEEE CAS Student Design Competition, Heimlich project.`,
+            "exp.3": `<time>2024–2026</time> <strong>BRAFITEC double degree</strong> <span class='tipo'>Education</span>, ${linkExterno(LINKS.polytech, "Polytech Montpellier")}, ${linkExterno(LINKS.mea, "Microelectronics and Automatic Control")}.`,
+            "exp.4": `<time>2025</time> <strong>Research internship</strong> <span class='tipo'>Internship</span>, LIRMM, Montpellier, Apr–Jul. Tool for the environmental impact analysis of software.`,
+            "exp.5": `<time>2026</time> <strong>Embedded systems R&amp;D internship</strong> <span class='tipo'>Internship</span>, ADVEEZ, Feb–Aug. Inductive load sensor.`,
             
             "rodape.humor": "In my spare time, I conduct informal yet precise analysis of notable events and interpersonal relationships, popularly known as gossip. During working hours, I do engineering.",
             
@@ -202,11 +209,11 @@
             "iso.desc" : 'Prototype de jeu isométrique en 2D <br><b>Catégorie :</b> Prototype <br><b>Niveau : </b> 5 (13 tests, version reproductible) <br><b>Alignement :</b> Neutre et modulaire <br><b>Compétences :</b> Génération procédurale, automate fini à 8 directions, conversion ascendante de résolution<br><b>Point faible :</b> Ennemis (pas encore implémentés)<br><small style="color: #888; font-style: italic;">— Signé : Le programmeur, techniquement responsable du chaos</small>',
             
             "exp.titulo": "Expérience et formation",
-            "exp.1": "<time>2026</time> <strong>Stage en R&amp;D sur les systèmes embarqués</strong>, ADVEEZ, févr.–août. Capteur de charge par induction.",
-            "exp.2": "<time>2025</time> <strong>Stage de recherche</strong>, LIRMM, Montpellier, avr.–juil. Outil d'analyse de l'impact environnemental des logiciels.",
-            "exp.3": "<time>2024–2026</time> <strong>Double diplôme BRAFITEC</strong>, Polytech Montpellier, Microélectronique et Automatique.",
-            "exp.4": "<time>2023</time> <strong>Lauréat mondial</strong>, IEEE CAS Student Design Competition, projet Heimlich.",
-            "exp.5": "<time>2021–2026</time> <strong>Génie informatique</strong>, PUCRS.",
+            "exp.1": `<time>2021–2026</time> <strong>${linkExterno(LINKS.pucrsCurso, "Génie informatique")}</strong> <span class='tipo'>Formation</span>, ${linkExterno(LINKS.pucrs, "PUCRS")}.`,
+            "exp.2": `<time>2023</time> <strong>${linkExterno(LINKS.ieee, "Lauréat mondial")}</strong> <span class='tipo'>Prix</span>, IEEE CAS Student Design Competition, projet Heimlich.`,
+            "exp.3": `<time>2024–2026</time> <strong>Double diplôme BRAFITEC</strong> <span class='tipo'>Formation</span>, ${linkExterno(LINKS.polytech, "Polytech Montpellier")}, ${linkExterno(LINKS.mea, "Microélectronique et Automatique")}.`,
+            "exp.4": `<time>2025</time> <strong>Stage de recherche</strong> <span class='tipo'>Stage</span>, LIRMM, Montpellier, avr.–juil. Outil d'analyse de l'impact environnemental des logiciels.`,
+            "exp.5": `<time>2026</time> <strong>Stage en R&amp;D sur les systèmes embarqués</strong> <span class='tipo'>Stage</span>, ADVEEZ, févr.–août. Capteur de charge par induction.`,
             
             "rodape.humor": "Pendant mon temps libre, je mène une analyse informelle mais précise d'événements notables et de relations interpersonnelles, communément appelée commérage. Pendant mes heures de travail, je fais de l'ingénierie.",
             
@@ -287,3 +294,7 @@
            });
        });
    });
+
+    function linkExterno(url, texto) {
+        return "<a href='" + url + "' target='_blank' rel='noopener noreferrer'>" + texto + "</a>";
+    }
