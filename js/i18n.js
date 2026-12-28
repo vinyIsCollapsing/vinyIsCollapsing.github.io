@@ -103,7 +103,7 @@
             "nav.cv": "Curriculum Vitae",
             
             "sobre.titulo": "About me",
-            "sobre.texto": "Computer Engineer with a degree from PUCRS, holding a dual degree in Microelectronics and Automation from Polytech Montpellier through the BRAFITEC (Brasil France Ingénieur Technologie) program. Specializes in robotics, embedded systems, and 3D modeling, from firmware to simulation.",
+            "sobre.texto": "Computer Engineer with a degree from PUCRS, holding a dual degree in Microelectronics and Automation from Polytech Montpellier through the BRAFITEC (Brasil France Ingénieur Technologie) program. Specialized   in robotics, embedded systems, and 3D modeling, from firmware to simulation.",
             "sobre.habilidades": "Skills",
             "sobre.limpar-filtros": "Clean filter",
             
@@ -142,11 +142,11 @@
             
             
             "exp.titulo": "Experience and education",
-            "exp.1": `<time>2021–2026</time> <strong>${linkExterno(LINKS.pucrsCurso, "Computer Engineering")}</strong> <span class='tipo'>Education</span>, ${linkExterno(LINKS.pucrs, "PUCRS")}.`,
-            "exp.2": `<time>2023</time> <strong>${linkExterno(LINKS.ieee, "World winner")}</strong> <span class='tipo'>Award</span>, IEEE CAS Student Design Competition, Heimlich project.`,
-            "exp.3": `<time>2024–2026</time> <strong>BRAFITEC double degree</strong> <span class='tipo'>Education</span>, ${linkExterno(LINKS.polytech, "Polytech Montpellier")}, ${linkExterno(LINKS.mea, "Microelectronics and Automatic Control")}.`,
-            "exp.4": `<time>2025</time> <strong>Research internship</strong> <span class='tipo'>Internship</span>, LIRMM, Montpellier, Apr–Jul. Tool for the environmental impact analysis of software.`,
-            "exp.5": `<time>2026</time> <strong>Embedded systems R&amp;D internship</strong> <span class='tipo'>Internship</span>, ADVEEZ, Feb–Aug. Inductive load sensor.`,
+            "exp.1": `<time>2021–2026 <span class='tipo'>Education</span> </time> <strong>${linkExterno(LINKS.pucrsCurso, "Computer Engineering")}</strong> , ${linkExterno(LINKS.pucrs, "PUCRS")}.`,
+            "exp.2": `<time>2023 <span class='tipo'>Award</span> </time> <strong>${linkExterno(LINKS.ieee, "World winner")}</strong>, IEEE CAS Student Design Competition, Heimlich project.`,
+            "exp.3": `<time>2024–2026 <span class='tipo'>Education</span> </time> <strong>BRAFITEC double degree</strong>, ${linkExterno(LINKS.polytech, "Polytech Montpellier")}, ${linkExterno(LINKS.mea, "Microelectronics and Automatic Control")}.`,
+            "exp.4": `<time>2025 <span class='tipo'>Internship</span> </time> <strong>Research internship</strong>, LIRMM, Montpellier, Apr–Jul. Tool for the environmental impact analysis of software.`,
+            "exp.5": `<time>2026 <span class='tipo'>Internship</span> </time> <strong>Embedded systems R&amp;D internship</strong>, ADVEEZ, Feb–Aug. Inductive load sensor.`,
             
             "rodape.humor": "In my spare time, I conduct informal yet precise analysis of notable events and interpersonal relationships, popularly known as gossip. During working hours, I do engineering.",
             
@@ -209,11 +209,11 @@
             "iso.desc" : 'Prototype de jeu isométrique en 2D <br><b>Catégorie :</b> Prototype <br><b>Niveau : </b> 5 (13 tests, version reproductible) <br><b>Alignement :</b> Neutre et modulaire <br><b>Compétences :</b> Génération procédurale, automate fini à 8 directions, conversion ascendante de résolution<br><b>Point faible :</b> Ennemis (pas encore implémentés)<br><small style="color: #888; font-style: italic;">— Signé : Le programmeur, techniquement responsable du chaos</small>',
             
             "exp.titulo": "Expérience et formation",
-            "exp.1": `<time>2021–2026</time> <strong>${linkExterno(LINKS.pucrsCurso, "Génie informatique")}</strong> <span class='tipo'>Formation</span>, ${linkExterno(LINKS.pucrs, "PUCRS")}.`,
-            "exp.2": `<time>2023</time> <strong>${linkExterno(LINKS.ieee, "Lauréat mondial")}</strong> <span class='tipo'>Prix</span>, IEEE CAS Student Design Competition, projet Heimlich.`,
-            "exp.3": `<time>2024–2026</time> <strong>Double diplôme BRAFITEC</strong> <span class='tipo'>Formation</span>, ${linkExterno(LINKS.polytech, "Polytech Montpellier")}, ${linkExterno(LINKS.mea, "Microélectronique et Automatique")}.`,
-            "exp.4": `<time>2025</time> <strong>Stage de recherche</strong> <span class='tipo'>Stage</span>, LIRMM, Montpellier, avr.–juil. Outil d'analyse de l'impact environnemental des logiciels.`,
-            "exp.5": `<time>2026</time> <strong>Stage en R&amp;D sur les systèmes embarqués</strong> <span class='tipo'>Stage</span>, ADVEEZ, févr.–août. Capteur de charge par induction.`,
+            "exp.1": `<time>2021–2026 <span class='tipo'>Formation</span> </time> <strong>${linkExterno(LINKS.pucrsCurso, "Génie informatique")}</strong>, ${linkExterno(LINKS.pucrs, "PUCRS")}.`,
+            "exp.2": `<time>2023 <span class='tipo'>Prix</span> </time> <strong>${linkExterno(LINKS.ieee, "Lauréat mondial")}</strong>, IEEE CAS Student Design Competition, projet Heimlich.`,
+            "exp.3": `<time>2024–2026 <span class='tipo'>Formation</span> </time> <strong>Double diplôme BRAFITEC</strong>, ${linkExterno(LINKS.polytech, "Polytech Montpellier")}, ${linkExterno(LINKS.mea, "Microélectronique et Automatique")}.`,
+            "exp.4": `<time>2025 <span class='tipo'>Stage</span> </time> <strong>Stage de recherche</strong>, LIRMM, Montpellier, avr.–juil. Outil d'analyse de l'impact environnemental des logiciels.`,
+            "exp.5": `<time>2026 <span class='tipo'>Stage</span> </time> <strong>Stage en R&amp;D sur les systèmes embarqués</strong>, ADVEEZ, févr.–août. Capteur de charge par induction.`,
             
             "rodape.humor": "Pendant mon temps libre, je mène une analyse informelle mais précise d'événements notables et de relations interpersonnelles, communément appelée commérage. Pendant mes heures de travail, je fais de l'ingénierie.",
             

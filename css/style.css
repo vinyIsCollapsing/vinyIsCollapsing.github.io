@@ -523,6 +523,37 @@ body.dark .status-prototipo { background-color: #30363d; color: #c9d1d9; }
 .linha-tempo li.premio::before   { background: #d4a017; }
 .linha-tempo li.premio           { border-color: #d4a017; }
 
+.linha-tempo li.premio {
+    background-image:
+        linear-gradient(105deg, transparent 40%, rgba(255, 215, 0, 0.28) 50%, transparent 60%),
+        linear-gradient(var(--cor-card), var(--cor-card));
+    background-size: 250% 100%, 100% 100%;
+    background-repeat: no-repeat;
+    background-position: 100% 0, 0 0;
+    animation: brilho-li 4s ease-in-out infinite;
+}
+
+@keyframes brilho-li {
+    0%        { background-position: 100% 0, 0 0; }
+    60%, 100% { background-position: 0 0, 0 0; }
+}
+
+.linha-tempo li.premio time,
+.linha-tempo li.premio strong {
+    color: #b8860b;
+}
+
+body.dark .linha-tempo li.premio time,
+body.dark .linha-tempo li.premio strong {
+    color: #f5d060;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .linha-tempo li.premio {
+        animation: none;
+    }
+}
+
 .linha-tempo time {
     display: block;
     font-family: var(--fonte-titulo);
@@ -560,5 +591,44 @@ body.dark .status-prototipo { background-color: #30363d; color: #c9d1d9; }
         opacity: 1;
         transform: none;
         transition: none;
+    }
+}
+
+/* ===== Card premiado (Heimlich) ===== */
+.projeto.premio {
+    position: relative;
+    overflow: hidden;
+    border-color: #d4a017;
+}
+
+.projeto.premio::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(105deg, transparent 40%, rgba(255, 215, 0, 0.28) 50%, transparent 60%);
+    transform: translateX(-100%);
+    animation: brilho-dourado 4s ease-in-out infinite;
+    pointer-events: none;
+}
+
+@keyframes brilho-dourado {
+    0%        { transform: translateX(-100%); }
+    60%, 100% { transform: translateX(100%); }
+}
+
+.projeto.premio h3,
+.projeto.premio > strong {
+    color: #b8860b;
+}
+
+body.dark .projeto.premio h3,
+body.dark .projeto.premio > strong {
+    color: #f5d060;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .projeto.premio::after {
+        animation: none;
+        display: none;
     }
 }
