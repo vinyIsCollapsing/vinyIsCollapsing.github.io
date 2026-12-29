@@ -73,9 +73,9 @@
             "iso.alt": "Execução do mundo isométrico",
             "iso.desc": 'Protótipo de jogo isométrico 2D <br><b>Classe:</b> Protótipo <br><b>Nível:</b> 5 (13 testes, build reproduzível) <br><b>Alinhamento:</b> Neutro e Modular <br><b>Habilidades:</b> Geração Procedural, FSM de 8 Direções, Upcast de Resolução<br><b>Fraqueza:</b> Inimigos (ainda não implementados)<br><small style="color: #888; font-style: italic;">— Assinado: O Programador, responsável técnico pelo caos</small>',
             
-            "portfolio.titulo": "Web Portfólio (A Origem)",
+            "portfolio.titulo": "Web Portfólio",
             "portfolio.alt": "Nada para ver aqui",
-            "portfolio.desc": "Repositório contendo a estrutura do portfólio",
+            "portfolio.desc": "Meu portfólio, construído do zero com <strong>HTML, CSS e JavaScript puros</strong>, sem frameworks, sem build step. Inclui tema claro/escuro persistido, menu mobile acessível, animações com <code>IntersectionObserver</code>, animação de máquina de escrever e suporte a três idiomas (PT/EN/FR).",
 
             "exp.titulo": "Experiência e formação",
             "exp.1": `<time>2021–2026 <span class='tipo'>Formação</span> </time> <strong>${linkExterno(LINKS.pucrsCurso, "Engenharia de Computação")}</strong>, ${linkExterno(LINKS.pucrs, "PUCRS")}.`,
@@ -144,6 +144,10 @@
             "iso.alt": "Isometric World Execution",
             "iso.desc": '2D isometric game prototype <br><b>Class:</b> Prototype <br><b>Level:</b> 5 (13 tests, reproducible build) <br><b>Alignment:</b> Neutral and Modular <br><b>Skills:</b> Procedural Generation, 8-Direction FSM, Resolution Upcast<br><b>Weakness:</b> Enemies (not yet implemented)<br><small style="color: #888; font-style: italic;">— Signed: The Programmer, technically responsible for the chaos</small>',
             
+            "portfolio.titulo": "Web Portfolio ",
+            "portfolio.alt": "Nothing to see here",
+            "portfolio.desc": "My portfolio, built from scratch with <strong>vanilla HTML, CSS and JavaScript</strong> — no frameworks, no build step. Features a persisted light/dark theme, an accessible mobile menu, <code>IntersectionObserver</code>-based animations, a typewriter effect and three-language support (PT/EN/FR).",
+
             "exp.titulo": "Experience and education",
             "exp.1": `<time>2021–2026 <span class='tipo'>Education</span> </time> <strong>${linkExterno(LINKS.pucrsCurso, "Computer Engineering")}</strong> , ${linkExterno(LINKS.pucrs, "PUCRS")}.`,
             "exp.2": `<time>2023 <span class='tipo'>Award</span> </time> <strong>${linkExterno(LINKS.ieee, "World winner")}</strong>, IEEE CAS Student Design Competition, Heimlich project.`,
@@ -211,6 +215,10 @@
             "iso.alt" : "Exécution d'Isometric World",
             "iso.desc" : 'Prototype de jeu isométrique en 2D <br><b>Catégorie :</b> Prototype <br><b>Niveau : </b> 5 (13 tests, version reproductible) <br><b>Alignement :</b> Neutre et modulaire <br><b>Compétences :</b> Génération procédurale, automate fini à 8 directions, conversion ascendante de résolution<br><b>Point faible :</b> Ennemis (pas encore implémentés)<br><small style="color: #888; font-style: italic;">— Signé : Le programmeur, techniquement responsable du chaos</small>',
             
+            "portfolio.titulo": "Portfolio Web",
+            "portfolio.alt": "Il n'y a rien à voir ici",
+            "portfolio.desc": "Mon portfolio, conçu de zéro avec <strong>HTML, CSS et JavaScript purs</strong> — sans frameworks, sans étape de build. Il inclut un thème clair/sombre persisté, un menu mobile accessible, des animations via <code>IntersectionObserver</code>, un effet de machine à écrire et la prise en charge de trois langues (PT/EN/FR).",
+
             "exp.titulo": "Expérience et formation",
             "exp.1": `<time>2021–2026 <span class='tipo'>Formation</span> </time> <strong>${linkExterno(LINKS.pucrsCurso, "Génie informatique")}</strong>, ${linkExterno(LINKS.pucrs, "PUCRS")}.`,
             "exp.2": `<time>2023 <span class='tipo'>Prix</span> </time> <strong>${linkExterno(LINKS.ieee, "Lauréat mondial")}</strong>, IEEE CAS Student Design Competition, projet Heimlich.`,
