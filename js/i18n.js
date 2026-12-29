@@ -73,6 +73,10 @@
             "iso.alt": "Execução do mundo isométrico",
             "iso.desc": 'Protótipo de jogo isométrico 2D <br><b>Classe:</b> Protótipo <br><b>Nível:</b> 5 (13 testes, build reproduzível) <br><b>Alinhamento:</b> Neutro e Modular <br><b>Habilidades:</b> Geração Procedural, FSM de 8 Direções, Upcast de Resolução<br><b>Fraqueza:</b> Inimigos (ainda não implementados)<br><small style="color: #888; font-style: italic;">— Assinado: O Programador, responsável técnico pelo caos</small>',
             
+            "portfolio.titulo": "Web Portfólio (A Origem)",
+            "portfolio.alt": "Nada para ver aqui",
+            "portfolio.desc": "Repositório contendo a estrutura do portfólio",
+
             "exp.titulo": "Experiência e formação",
             "exp.1": `<time>2021–2026 <span class='tipo'>Formação</span> </time> <strong>${linkExterno(LINKS.pucrsCurso, "Engenharia de Computação")}</strong>, ${linkExterno(LINKS.pucrs, "PUCRS")}.`,
             "exp.2": `<time>2023 <span class='tipo'>Prêmio</span></time> <strong>${linkExterno(LINKS.ieee, "Vencedor mundial")}</strong>, IEEE CAS Student Design Competition, projeto Heimlich.`,
@@ -139,7 +143,6 @@
             "iso.titulo": "Isometric World",
             "iso.alt": "Isometric World Execution",
             "iso.desc": '2D isometric game prototype <br><b>Class:</b> Prototype <br><b>Level:</b> 5 (13 tests, reproducible build) <br><b>Alignment:</b> Neutral and Modular <br><b>Skills:</b> Procedural Generation, 8-Direction FSM, Resolution Upcast<br><b>Weakness:</b> Enemies (not yet implemented)<br><small style="color: #888; font-style: italic;">— Signed: The Programmer, technically responsible for the chaos</small>',
-            
             
             "exp.titulo": "Experience and education",
             "exp.1": `<time>2021–2026 <span class='tipo'>Education</span> </time> <strong>${linkExterno(LINKS.pucrsCurso, "Computer Engineering")}</strong> , ${linkExterno(LINKS.pucrs, "PUCRS")}.`,
