@@ -63,7 +63,7 @@
             
             "os.titulo": "Quase um SO",
             "os.alt": "Execução exemplo do SO em terminal",
-            "os.desc": "Um pequeno sistema operacional educativo traduzido de Java para C++ construído durante a discíplina Sistemas Operacionais da PUCRS. Inclue uma máquina virtual com memória paginada, gerente de memória, gerente de processos, syscall/interrupções e um shell interátivo",
+            "os.desc": "Um sistema operacional didático traduzido de Java para C++ construído durante a discíplina Sistemas Operacionais da PUCRS. Inclue uma máquina virtual com memória paginada, gerente de memória, gerente de processos, syscall/interrupções e um shell interátivo",
             
             "emerging.titulo": "Constelação Emergente",
             "emerging.alt": "Placas micro:bit sendo sincronizadas",
@@ -134,7 +134,7 @@
             
             "os.titulo": "Almost an OS",
             "os.alt": "Example of the OS running in a terminal",
-            "os.desc": "A small educational operating system ported from Java to C++, built during the Operating Systems course at PUCRS. It includes a virtual machine with paged memory, a memory manager, a process manager, system calls/interrupts, and an interactive shell",
+            "os.desc": "An educational operating system ported from Java to C++, built during the Operating Systems course at PUCRS. It includes a virtual machine with paged memory, a memory manager, a process manager, system calls/interrupts, and an interactive shell",
             
             "emerging.titulo": "Emerging Constellation",
             "emerging.alt": "Synchronized micro:bit boards",
@@ -205,7 +205,7 @@
             
             "os.titulo" : "Presque un système d'exploitation",
             "os.alt" : "Exemple du système d'exploitation en cours d'exécution dans un terminal",
-            "os.desc" : "Un petit système d'exploitation pédagogique porté de Java vers C++, développé dans le cadre du cours sur les systèmes d'exploitation à la PUCRS. Il comprend une machine virtuelle avec mémoire paginée, un gestionnaire de mémoire, un gestionnaire de processus, des appels système et des interruptions, ainsi qu’un shell interactif",
+            "os.desc" : "Un système d'exploitation didactique traduit de Java vers C++, développé dans le cadre du cours sur les systèmes d'exploitation à la PUCRS. Il comprend une machine virtuelle avec mémoire paginée, un gestionnaire de mémoire, un gestionnaire de processus, des appels système et des interruptions, ainsi qu’un shell interactif",
 
             "emerging.titulo" : "Constellation Émergente",
             "emerging.alt" : "Cartes micro:bit synchronisées",
