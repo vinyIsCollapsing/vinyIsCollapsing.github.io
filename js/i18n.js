@@ -3,7 +3,7 @@
    ============================================ */
 
    const IDIOMAS_SUPORTADOS = ["pt", "en", "fr"];
-   const IDIOMA_PADRAO = "pt";
+   const IDIOMA_PADRAO = "en";
    const LANG_HTML = { pt: "pt-BR", en: "en", fr: "fr" };
    const CURRICULOS = {
     pt: "assets/curriculo/Curriculum_Vitae-PT.pdf",
@@ -78,13 +78,14 @@
             "portfolio.desc": "Meu portfólio, construído do zero com <strong>HTML, CSS e JavaScript puros</strong>, sem frameworks, sem build step. Inclui tema claro/escuro persistido, menu mobile acessível, animações com <code>IntersectionObserver</code>, animação de máquina de escrever e suporte a três idiomas (PT/EN/FR).",
 
             "exp.titulo": "Experiência e formação",
-            "exp.1": `<time>2021–2026   <span class='tipo'>Formação             </span></time> <strong>${linkExterno(LINKS.pucrsCurso, "Engenharia de Computação")}</strong>, ${linkExterno(LINKS.pucrs, "PUCRS")}.`,
-            "exp.2": `<time>2022-2023   <span class='tipo'>Iniciação Científica </span></time> <strong> Bolsista de iniciação científica (PUCRS/FAPERGS)</strong>, Prototipagem em FPGA de aceleradores de hardware.`,
+            "exp.1": `<time>2021–2026   <span class='tipo'>Formação             </span></time> <strong>${linkExterno(LINKS.pucrsCurso, "Engenharia de Computação")} </strong>, ${linkExterno(LINKS.pucrs, "PUCRS")}.`,
+            "exp.2": `<time>2022-2023   <span class='tipo'>Iniciação Científica </span></time> <strong>Bolsista de iniciação científica</strong>, PUCRS/FAPERGS, set–ago. Prototipagem em FPGA de aceleradores de hardware.`,
             "exp.3": `<time>2023        <span class='tipo'>Prêmio               </span></time> <strong>${linkExterno(LINKS.ieee, "Vencedor mundial")}</strong>, IEEE CAS Student Design Competition, projeto Heimlich.`,
-            "exp.4": `<time>2023-2024   <span class="tipo">Estágio              </span></time> <strong>Estágio de desenvolvimento</strong>, PUCRS Datacom, out–ago. Gerência e monitoramento de redes.`,
-            "exp.5": `<time>2024–2026   <span class='tipo'>Formação             </span></time> <strong>Dupla diplomação BRAFITEC</strong>, ${linkExterno(LINKS.polytech, "Polytech Montpellier")}, ${linkExterno(LINKS.mea, "Microeletrônica e Automática")}.`,
-            "exp.6": `<time>2025        <span class='tipo'>Estágio              </span></time> <strong>Estágio de pesquisa</strong>, LIRMM, Montpellier, abr–jul. Ferramenta de análise de impacto ambiental de software.`,
-            "exp.7": `<time>2026        <span class='tipo'>Estágio              </span></time> <strong>Estágio em P&amp;D de sistemas embarcados</strong>, ADVEEZ, fev–ago. Sensor de carga por indução.`,
+            "exp.4": `<time>2023        <span class='tipo'>Tutor                </span></time> <strong>Tutor voluntário </strong>, PUCRS, ago–out. Programação Orientada a Objetos para cursos de Engenharia de Computação e Ciência da Computação.`,
+            "exp.5": `<time>2023-2024   <span class="tipo">Estágio              </span></time> <strong>Estágio de desenvolvimento</strong>, PUCRS Datacom, out–ago. Gerência e monitoramento de redes.`,
+            "exp.6": `<time>2024–2026   <span class='tipo'>Formação             </span></time> <strong>Dupla diplomação BRAFITEC</strong>, ${linkExterno(LINKS.polytech, "Polytech Montpellier")}, ${linkExterno(LINKS.mea, "Microeletrônica e Automática")}.`,
+            "exp.7": `<time>2025        <span class='tipo'>Estágio              </span></time> <strong>Estágio de pesquisa</strong>, LIRMM, Montpellier, abr–jul. Ferramenta de análise de impacto ambiental de software.`,
+            "exp.8": `<time>2026        <span class='tipo'>Estágio              </span></time> <strong>Estágio em P&amp;D de sistemas embarcados</strong>, ADVEEZ, fev–ago. Sensor de carga por indução.`,
             
             "rodape.humor": "Nas horas vagas, faço análise informal precisa de eventos notáveis ou relacionamentos interpessoais, popularmente conhecida como fofoca. No expediente, faço engenharia.",
             
@@ -151,13 +152,14 @@
             "portfolio.desc": "My portfolio, built from scratch with <strong>vanilla HTML, CSS and JavaScript</strong> — no frameworks, no build step. Features a persisted light/dark theme, an accessible mobile menu, <code>IntersectionObserver</code>-based animations, a typewriter effect and three-language support (PT/EN/FR).",
 
             "exp.titulo": "Experience and education",
-            "exp.1": `<time>2021–2026 <span class='tipo'>Education</span></time> <strong>${linkExterno(LINKS.pucrsCurso, "Computer Engineering")}</strong>, ${linkExterno(LINKS.pucrs, "PUCRS")}.`,
-            "exp.2": `<time>2022–2023 <span class='tipo'>Research scholarship</span></time> <strong>Undergraduate research scholarship (PUCRS/FAPERGS)</strong>, FPGA prototyping of hardware accelerators.`,
-            "exp.3": `<time>2023 <span class='tipo'>Award</span></time> <strong>${linkExterno(LINKS.ieee, "World winner")}</strong>, IEEE CAS Student Design Competition, Heimlich project.`,
-            "exp.4": `<time>2023–2024 <span class='tipo'>Internship</span></time> <strong>Development internship</strong>, PUCRS Datacom, Oct 2023–Aug 2024. Network management and monitoring.`,
-            "exp.5": `<time>2024–2026 <span class='tipo'>Education</span></time> <strong>BRAFITEC double degree</strong>, ${linkExterno(LINKS.polytech, "Polytech Montpellier")}, ${linkExterno(LINKS.mea, "Microelectronics and Automatic Control")}.`,
-            "exp.6": `<time>2025 <span class='tipo'>Internship</span></time> <strong>Research internship</strong>, LIRMM, Montpellier, Apr–Jul. Tool for the environmental impact analysis of software.`,
-            "exp.7": `<time>2026 <span class='tipo'>Internship</span></time> <strong>Embedded systems R&amp;D internship</strong>, ADVEEZ, Feb–Aug. Inductive load sensor.`,
+            "exp.1": `<time>2021–2026   <span class='tipo'>Education            </span></time> <strong>${linkExterno(LINKS.pucrsCurso, "Computer Engineering")}</strong>, ${linkExterno(LINKS.pucrs, "PUCRS")}.`,
+            "exp.2": `<time>2022–2023   <span class='tipo'>Research scholarship </span></time> <strong>Undergraduate research scholarship</strong>, PUCRS/FAPERGS, Sept–Aug. FPGA prototyping of hardware accelerators.`,
+            "exp.3": `<time>2023        <span class='tipo'>Award                </span></time> <strong>${linkExterno(LINKS.ieee, "World winner")}</strong>, IEEE CAS Student Design Competition, Heimlich project.`,
+            "exp.4": `<time>2023        <span class='tipo'>Tutor                </span></time> <strong>Volunteer tutor</strong>, PUCRS, Aug–Oct. Object-Oriented Programming for Computer Engineering and Computer Science courses.`,
+            "exp.5": `<time>2023–2024   <span class='tipo'>Internship           </span></time> <strong>Development internship</strong>, PUCRS Datacom, Oct–Aug. Network management and monitoring.`,
+            "exp.6": `<time>2024–2026   <span class='tipo'>Education            </span></time> <strong>BRAFITEC double degree</strong>, ${linkExterno(LINKS.polytech, "Polytech Montpellier")}, ${linkExterno(LINKS.mea, "Microelectronics and Automatic Control")}.`,
+            "exp.7": `<time>2025        <span class='tipo'>Internship           </span></time> <strong>Research internship</strong>, LIRMM, Montpellier, Apr–Jul. Tool for the environmental impact analysis of software.`,
+            "exp.8": `<time>2026        <span class='tipo'>Internship           </span></time> <strong>Embedded systems R&amp;D internship</strong>, ADVEEZ, Feb–Aug. Inductive load sensor.`,
             
             "rodape.humor": "In my spare time, I conduct informal yet precise analysis of notable events and interpersonal relationships, popularly known as gossip. During working hours, I do engineering.",
             
@@ -224,13 +226,14 @@
             "portfolio.desc": "Mon portfolio, conçu de zéro avec <strong>HTML, CSS et JavaScript purs</strong> — sans frameworks, sans étape de build. Il inclut un thème clair/sombre persisté, un menu mobile accessible, des animations via <code>IntersectionObserver</code>, un effet de machine à écrire et la prise en charge de trois langues (PT/EN/FR).",
 
             "exp.titulo": "Expérience et formation",
-            "exp.1": `<time>2021–2026 <span class='tipo'>Formation</span></time> <strong>${linkExterno(LINKS.pucrsCurso, "Génie informatique")}</strong>, ${linkExterno(LINKS.pucrs, "PUCRS")}.`,
-            "exp.2": `<time>2022–2023 <span class='tipo'>Initiation à la recherche</span></time> <strong>Bourse d'initiation à la recherche (PUCRS/FAPERGS)</strong>, prototypage sur FPGA d'accélérateurs matériels.`,
-            "exp.3": `<time>2023 <span class='tipo'>Prix</span></time> <strong>${linkExterno(LINKS.ieee, "Lauréat mondial")}</strong>, IEEE CAS Student Design Competition, projet Heimlich.`,
-            "exp.4": `<time>2023–2024 <span class='tipo'>Stage</span></time> <strong>Stage de développement</strong>, PUCRS Datacom, oct. 2023–août 2024. Gestion et supervision de réseaux.`,
-            "exp.5": `<time>2024–2026 <span class='tipo'>Formation</span></time> <strong>Double diplôme BRAFITEC</strong>, ${linkExterno(LINKS.polytech, "Polytech Montpellier")}, ${linkExterno(LINKS.mea, "Microélectronique et Automatique")}.`,
-            "exp.6": `<time>2025 <span class='tipo'>Stage</span></time> <strong>Stage de recherche</strong>, LIRMM, Montpellier, avr.–juil. Outil d'analyse de l'impact environnemental des logiciels.`,
-            "exp.7": `<time>2026 <span class='tipo'>Stage</span></time> <strong>Stage en R&amp;D sur les systèmes embarqués</strong>, ADVEEZ, févr.–août. Capteur de charge par induction.`,
+            "exp.1": `<time>2021–2026   <span class='tipo'>Formation</span> </time> <strong>${linkExterno(LINKS.pucrsCurso, "Génie informatique")}</strong>, ${linkExterno(LINKS.pucrs, "PUCRS")}.`,
+            "exp.2": `<time>2022–2023   <span class='tipo'>Initiation à la recherche</span></time> <strong>Bourse d'initiation à la recherche</strong>, PUCRS/FAPERGS, sept–août. Prototypage sur FPGA d'accélérateurs matériels.`,
+            "exp.3": `<time>2023        <span class='tipo'>Prix</span>      </time> <strong>${linkExterno(LINKS.ieee, "Lauréat mondial")}</strong>, IEEE CAS Student Design Competition, projet Heimlich.`,
+            "exp.4": `<time>2023        <span class='tipo'>Tuteur</span>    </time> <strong>Tuteur bénévole</strong>, PUCRS, août–oct. Programmation orientée objet pour les cursus d'ingénierie informatique et de sciences de l'informatique.`,
+            "exp.5": `<time>2023–2024   <span class='tipo'>Stage</span>     </time> <strong>Stage de développement</strong>, PUCRS Datacom, oct–août. Gestion et supervision de réseaux.`,
+            "exp.6": `<time>2024–2026   <span class='tipo'>Formation</span> </time> <strong>Double diplôme BRAFITEC</strong>, ${linkExterno(LINKS.polytech, "Polytech Montpellier")}, ${linkExterno(LINKS.mea, "Microélectronique et Automatique")}.`,
+            "exp.7": `<time>2025        <span class='tipo'>Stage</span>     </time> <strong>Stage de recherche</strong>, LIRMM, Montpellier, avr–juil. Outil d'analyse de l'impact environnemental des logiciels.`,
+            "exp.8": `<time>2026        <span class='tipo'>Stage</span>     </time> <strong>Stage en R&amp;D sur les systèmes embarqués</strong>, ADVEEZ, févr–août. Capteur de charge par induction.`,
 
             "rodape.humor": "Pendant mon temps libre, je mène une analyse informelle mais précise d'événements notables et de relations interpersonnelles, communément appelée commérage. Pendant mes heures de travail, je fais de l'ingénierie.",
             
@@ -248,8 +251,7 @@
            if (IDIOMAS_SUPORTADOS.includes(salvo)) return salvo;
        } catch (e) {}
    
-       const navegador = (navigator.language || IDIOMA_PADRAO).slice(0, 2).toLowerCase();
-       return IDIOMAS_SUPORTADOS.includes(navegador) ? navegador : IDIOMA_PADRAO;
+       return IDIOMA_PADRAO;
    }
    
    function traduzir(chave) {
