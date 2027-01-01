@@ -65,19 +65,19 @@
             <h3 id="titulo-habilidades" data-i18n="sobre.habilidades"></h3>
             
             <!--- Filtros -->
-            <div class="filtros" role="group" aria-label="titulo-habilidades">
+            <div class="filtros" role="group" data-i18n-aria="sobre.habilidades" aria-label="Habilidades">
                 <ul>
-                    <li><button class="filtro-hab" data-skill="cpp" aria-pressed="false">           C/C++</button></li>
-                    <li><button class="filtro-hab" data-skill="python" aria-pressed="false">        Python</button></li>
-                    <li><button class="filtro-hab" data-skill="octave" aria-pressed="false">        Octave</button></li>
-                    <li><button class="filtro-hab" data-skill="coppeliasim" aria-pressed="false">   CoppeliaSim</button></li>
-                    <li><button class="filtro-hab" data-skill="microbit" aria-pressed="false">      BBC Microbit</button></li>
-                    <li><button class="filtro-hab" data-skill="platformio" aria-pressed="false">    PlatformIO</button></li>
-                    <li><button class="filtro-hab" data-skill="freecad" aria-pressed="false">       FreeCAD</button></li>
-                    <li><button class="filtro-hab" data-skill="cmake" aria-pressed="false">         CMake</button></li>
+                    <li><button class="filtro-hab" data-skill="cpp" aria-pressed="false">C/C++</button></li>
+                    <li><button class="filtro-hab" data-skill="python" aria-pressed="false">Python</button></li>
+                    <li><button class="filtro-hab" data-skill="octave" aria-pressed="false">Octave</button></li>
+                    <li><button class="filtro-hab" data-skill="coppeliasim" aria-pressed="false">CoppeliaSim</button></li>
+                    <li><button class="filtro-hab" data-skill="microbit" aria-pressed="false">BBC Microbit</button></li>
+                    <li><button class="filtro-hab" data-skill="platformio" aria-pressed="false">PlatformIO</button></li>
+                    <li><button class="filtro-hab" data-skill="freecad" aria-pressed="false">FreeCAD</button></li>
+                    <li><button class="filtro-hab" data-skill="cmake" aria-pressed="false">CMake</button></li>
                     <li><button id="limpar-filtros" type="button" hidden data-i18n="sobre.limpar-filtros"></button></li>
-                    <p id="contador" aria-live="polite"></p>
                 </ul>
+                <p id="contador" aria-live="polite"></p>
             </div>
             <p id="vazio" hidden>Nenhum projeto com essa combinação.</p>
         </section>
@@ -137,7 +137,7 @@
                     </div>
                     <div class="projeto-conteudo">
                         <h3 data-i18n="os.titulo"></h3>
-                        <span class="status status-evolucao" data-i18n="status.evolucao"></span>
+                        <span class="status status-concluido" data-i18n="status.concluido"></span>
                         <p data-i18n-html="os.desc"></p>
                         <ul class="projeto-tags">
                             <li>C/C++</li>
@@ -215,11 +215,13 @@
         <section id="experiencia">
             <h2 data-i18n="exp.titulo">Experiência e formação</h2>
             <ol class="linha-tempo">
-                <li class="estagio" data-i18n-html="exp.5"><time>2026</time> <strong>Estágio em P&amp;D de sistemas embarcados</strong> <span class="tipo">Estágio</span>, ADVEEZ, fev–ago. Sensor de carga por indução.</li>
-                <li class="estagio" data-i18n-html="exp.4"><time>2025</time> <strong>Estágio de pesquisa</strong> <span class="tipo">Estágio</span>, LIRMM, Montpellier, abr–jul. Ferramenta de análise de impacto ambiental de software.</li>
-                <li class="formacao" data-i18n-html="exp.3"><time>2024–2026</time> <strong>Dupla diplomação BRAFITEC</strong> <span class="tipo">Formação</span>, Polytech Montpellier, Microeletrônica e Automática.</li>
-                <li class="premio" data-i18n-html="exp.2"><time>2023</time> <strong>Vencedor mundial</strong> <span class="tipo">Prêmio</span>, IEEE CAS Student Design Competition, projeto Heimlich.</li>
-                <li class="formacao" data-i18n-html="exp.1"><time>2021–2026</time> <strong>Engenharia de Computação</strong> <span class="tipo">Formação</span>, PUCRS.</li>
+                <li class="estagio"     data-i18n-html="exp.7"> <time>2026      </time> <strong>Estágio em P&amp;D de sistemas embarcados</strong> <span class="tipo">Estágio</span>, ADVEEZ, fev–ago. Sensor de carga por indução.</li>
+                <li class="estagio"     data-i18n-html="exp.6"> <time>2025      </time> <strong>Estágio de pesquisa</strong> <span class="tipo">Estágio</span>, LIRMM, Montpellier, abr–jul. Ferramenta de análise de impacto ambiental de software.</li>
+                <li class="formacao"    data-i18n-html="exp.5"> <time>2024–2026 </time> <strong>Dupla diplomação BRAFITEC</strong> <span class="tipo">Formação</span>, Polytech Montpellier, Microeletrônica e Automática.</li>
+                <li class="estagio"     data-i18n-html="exp.4"> <time>2023–2024 </time> <strong>Estágio de desenvolvimento</strong> <span class="tipo">Estágio</span>, PUCRS Datacom, out–ago. Gerência e monitoramento de redes.</li>
+                <li class="premio"      data-i18n-html="exp.3"> <time>2023      </time> <strong>Vencedor mundial</strong> <span class="tipo">Prêmio</span>, IEEE CAS Student Design Competition, projeto Heimlich.</li>
+                <li class="ic"          data-i18n-html="exp.2"> <time>2022–2023 </time> <strong>Bolsista de iniciação científica (PUCRS/FAPERGS)</strong> <span class="tipo">Iniciação científica</span>, Prototipagem em FPGA de aceleradores de hardware.</li>
+                <li class="formacao"    data-i18n-html="exp.1"> <time>2021–2026 </time> <strong>Engenharia de Computação</strong> <span class="tipo">Formação</span>, PUCRS.</li>
             </ol>
         </section>
 
